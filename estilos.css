@@ -1,0 +1,186 @@
+/* =========================================================
+   ÓRBITA — Tienda de tecnología y estilo urbano
+   Hoja de estilos personalizada (complementa Bootstrap 5)
+   ========================================================= */
+
+:root {
+  --orbita-navy: #12172B;
+  --orbita-navy-soft: #1C2340;
+  --orbita-amber: #FCA311;
+  --orbita-teal: #2EC4B6;
+  --orbita-bg: #F7F7FA;
+  --orbita-text: #1B1B1F;
+  --orbita-muted: #6B7280;
+  --font-display: "Sora", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--orbita-text);
+  background-color: var(--orbita-bg);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.display-title {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-orbita {
+  background-color: var(--orbita-navy) !important;
+}
+.navbar-orbita .nav-link {
+  color: rgba(255, 255, 255, 0.75) !important;
+  font-weight: 500;
+  transition: color .15s ease;
+}
+.navbar-orbita .nav-link.active,
+.navbar-orbita .nav-link:hover {
+  color: #ffffff !important;
+}
+.navbar-orbita .navbar-brand {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+.navbar-orbita .navbar-brand span {
+  color: var(--orbita-amber);
+}
+
+/* ---------- Botones ---------- */
+.btn-orbita {
+  background-color: var(--orbita-amber);
+  border-color: var(--orbita-amber);
+  color: var(--orbita-navy);
+  font-weight: 600;
+}
+.btn-orbita:hover {
+  background-color: #e0930a;
+  border-color: #e0930a;
+  color: var(--orbita-navy);
+}
+.btn-outline-orbita {
+  border-color: var(--orbita-navy);
+  color: var(--orbita-navy);
+  font-weight: 600;
+}
+.btn-outline-orbita:hover {
+  background-color: var(--orbita-navy);
+  color: #fff;
+}
+
+/* ---------- Hero / Carrusel ---------- */
+.hero-carousel .carousel-item {
+  height: 62vh;
+  min-height: 380px;
+  background-size: cover;
+  background-position: center;
+}
+.hero-carousel .carousel-caption {
+  bottom: 20%;
+  background: rgba(18, 23, 43, 0.55);
+  border-radius: 1rem;
+  padding: 1.5rem 2rem;
+  backdrop-filter: blur(2px);
+}
+.hero-carousel .carousel-caption h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+/* ---------- Tarjetas ---------- */
+.card-orbita {
+  border: none;
+  border-radius: 0.9rem;
+  box-shadow: 0 4px 18px rgba(18, 23, 43, 0.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-orbita:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(18, 23, 43, 0.14);
+}
+.card-orbita img {
+  border-top-left-radius: 0.9rem;
+  border-top-right-radius: 0.9rem;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ---------- Íconos de grilla ---------- */
+.icon-circle {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(46, 196, 182, 0.12);
+  color: var(--orbita-teal);
+  font-size: 1.8rem;
+  margin: 0 auto 1rem;
+}
+
+/* ---------- Secciones ---------- */
+.section-eyebrow {
+  color: var(--orbita-amber);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 700;
+  font-size: .75rem;
+}
+
+/* ---------- ScrollSpy sidebar (Nosotros) ---------- */
+#nav-nosotros .nav-link {
+  color: var(--orbita-text);
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  padding: .6rem 1rem;
+}
+#nav-nosotros .nav-link.active {
+  background-color: var(--orbita-navy);
+  color: #fff;
+  border-left: 3px solid var(--orbita-amber);
+}
+.scroll-panel {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+/* ---------- Acordeón ---------- */
+.accordion-button:not(.collapsed) {
+  background-color: rgba(252, 163, 17, 0.12);
+  color: var(--orbita-navy);
+}
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: var(--orbita-amber);
+}
+
+/* ---------- Badges categorías (Blog) ---------- */
+.list-group-item-orbita {
+  background-color: var(--orbita-navy-soft);
+  color: #fff;
+  border-color: rgba(255,255,255,0.08);
+}
+
+/* ---------- Footer ---------- */
+footer.footer-orbita {
+  background-color: var(--orbita-navy);
+  color: rgba(255,255,255,0.75);
+}
+footer.footer-orbita a {
+  color: #fff;
+}
+
+/* ---------- Utilidades varias ---------- */
+.rounded-orbita { border-radius: 1rem; }
+.bg-soft { background-color: #EDEFF7; }
+.text-amber { color: var(--orbita-amber); }
+.text-teal { color: var(--orbita-teal); }
+.fw-display { font-family: var(--font-display); }
+
+@media (max-width: 767.98px) {
+  .hero-carousel .carousel-item { height: 50vh; min-height: 320px; }
+}

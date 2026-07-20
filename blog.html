@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÓRBITA | Blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-orbita sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-hexagon-fill me-1"></i>ÓRBITA<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item active" href="blog.html"><i class="bi bi-journal-text me-2"></i>Blog</a></li>
+            <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-megaphone me-2"></i>Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="container py-5 text-center">
+  <p class="section-eyebrow">Aprende con nosotros</p>
+  <h1 class="fw-bold">Nuestro Blog de Tecnología</h1>
+  <p class="text-muted col-lg-7 mx-auto">Artículos sobre diseño web, desarrollo y las últimas tendencias en Bootstrap.</p>
+</header>
+
+<section class="container pb-5">
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <h5 class="fw-bold mb-3">Últimas Entradas</h5>
+
+      <div class="card card-orbita mb-4 flex-md-row overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=80" class="img-fluid" style="width:260px; object-fit:cover;" alt="Grid System Bootstrap 5">
+        <div class="card-body">
+          <h5 class="card-title">Dominando el Grid System de Bootstrap 5</h5>
+          <p class="card-text text-muted">Una guía completa para entender cómo funciona la cuadrícula responsive y por qué es fundamental para el diseño mobile-first.</p>
+          <p class="text-muted small"><i class="bi bi-calendar3 me-1"></i>Publicado el 15 de octubre, 2025</p>
+          <a href="#" class="btn btn-orbita btn-sm">Leer Artículo Completo</a>
+        </div>
+      </div>
+
+      <div class="card card-orbita mb-4 flex-md-row overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?auto=format&fit=crop&w=500&q=80" class="img-fluid" style="width:260px; object-fit:cover;" alt="Clases de utilidad Bootstrap">
+        <div class="card-body">
+          <h5 class="card-title">10 Clases de Utilidad que Debes Conocer</h5>
+          <p class="card-text text-muted">Aprende a acelerar tu flujo de trabajo con las clases de utilidad de margen, padding, color y tipografía.</p>
+          <p class="text-muted small"><i class="bi bi-calendar3 me-1"></i>Publicado el 1 de noviembre, 2025</p>
+          <a href="#" class="btn btn-outline-orbita btn-sm">Leer Artículo Completo</a>
+        </div>
+      </div>
+
+      <div class="card card-orbita mb-4 flex-md-row overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80" class="img-fluid" style="width:260px; object-fit:cover;" alt="Componentes interactivos">
+        <div class="card-body">
+          <h5 class="card-title">Componentes Interactivos: Modales, Tabs y Acordeones</h5>
+          <p class="card-text text-muted">Cómo combinar Modal, Tabs y Accordion en un mismo proyecto sin conflictos de JavaScript.</p>
+          <p class="text-muted small"><i class="bi bi-calendar3 me-1"></i>Publicado el 20 de noviembre, 2025</p>
+          <a href="#" class="btn btn-outline-orbita btn-sm">Leer Artículo Completo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card card-orbita mb-4">
+        <div class="card-header fw-semibold" style="background-color:var(--orbita-navy); color:#fff;">Categorías Populares</div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Desarrollo Front-end <span class="badge text-bg-primary rounded-pill">14</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Diseño UX/UI <span class="badge text-bg-primary rounded-pill">8</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Frameworks CSS <span class="badge text-bg-primary rounded-pill">21</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card card-orbita">
+        <div class="card-body">
+          <h6 class="fw-bold">Sobre Nosotros</h6>
+          <p class="text-muted mb-0 small">Somos un equipo dedicado a simplificar el desarrollo web con las mejores herramientas y buenas prácticas de diseño.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-orbita py-4 mt-auto">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center">
+    <span class="mb-2 mb-md-0">Evaluación Integral ISIL © 2026-I</span>
+    <span class="mb-2 mb-md-0">Curso de Diseño y Desarrollo Web</span>
+    <div>
+      <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="me-3"><i class="bi bi-youtube"></i></a>
+      <a href="#"><i class="bi bi-tiktok"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
